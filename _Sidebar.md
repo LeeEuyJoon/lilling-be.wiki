@@ -1,6 +1,3 @@
-# 📚 Lilling 기술 문서
-
-🏠 [Home](https://github.com/LeeEuyJoon/lilling-be/wiki)
 
 ## 📘 Ⅰ. 시스템 개요
 - [프로젝트 목표](https://github.com/LeeEuyJoon/lilling-be/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)
