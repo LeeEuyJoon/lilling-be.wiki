@@ -63,8 +63,7 @@ Lilling은 **Segment Allocation(세그먼트 단위 ID 블록 발급)** 방식�
 - KGS는 DB의 `id_generator` 테이블을 통해 **전역 시퀀스(`current_max`)** 를 관리한다.  
 - App 서버는 KGS로부터 **ID 블록(예: 1000개 단위)** 을 미리 요청해 캐시에 저장한다.  
 - 블록이 소진되면 새로운 블록을 요청한다.  
-- KGS는 `SELECT ... FOR UPDATE` 트랜잭션으로  
-  **동시 요청을 직렬화하여 충돌을 완전히 방지**한다.
+- KGS는 SELECT ... FOR UPDATE 트랜잭션 (**Pessimistic Lock**)을 통해 동시 요청을 직렬화하여 충돌을 완전히 방지한다.
 
 **예시**
 
