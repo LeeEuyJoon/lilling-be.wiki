@@ -26,6 +26,7 @@ KGS는 다중 App 서버 환경에서도 **ID 충돌 없이, 빠르고 안정적
 ## 3. KGS 아키텍처
 
 <img width="700" alt="KGS다이어그램" src="https://github.com/user-attachments/assets/bf27dfbc-8a96-4c3a-934f-38819f1dfa98" />
+(app 서버 네 개로 가정)
 
 <br>
 <br>
