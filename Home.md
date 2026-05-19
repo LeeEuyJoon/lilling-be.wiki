@@ -2,12 +2,8 @@
 
 # 📚 Lilling 기술 문서
 
-Lilling은 URL Shortner 웹 프로그램입니다.  
-[「가상 면접 사례로 배우는 대규모 시스템 설계 기초」](https://product.kyobobook.co.kr/detail/S000001033116) 책의 8장 「URL 단축기 설계」 챕터에서 접한 아이디어를 출발점으로, 실제 서비스 시스템으로 구현하는 것을 목표로 합니다.
-
 <br>
 
-# 📑 목차
 
 ## 📘 Ⅰ. 시스템 개요
 - [프로젝트 목표](https://github.com/LeeEuyJoon/lilling-be/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)
